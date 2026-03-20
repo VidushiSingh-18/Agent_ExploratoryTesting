@@ -1,0 +1,62 @@
+
+════════════════════════════════════════════════════════════════
+  SESSION: 2026-03-19 20:41:47
+  Model  : gpt-4o
+  Site   : https://rahulshettyacademy.com/loginpagePractise/
+════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════
+  SESSION: 2026-03-19 20:42:43
+  Model  : gpt-4o
+  Site   : https://rahulshettyacademy.com/loginpagePractise/
+════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════
+  SESSION: 2026-03-19 20:44:28
+  Model  : gpt-4o
+  Site   : https://rahulshettyacademy.com/loginpagePractise/
+════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════
+  SESSION: 2026-03-19 20:52:38
+  Model  : gpt-4o
+  Site   : https://rahulshettyacademy.com/loginpagePractise/
+════════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+[FINDING]  2026-03-19 20:53:17
+Area        : Login
+Severity    : High
+Summary     : Login does not redirect after successful login
+Jira Ticket : KAN-7
+Screenshot  : reports/screenshots/login-success-bug_20260319_205304.png
+
+Steps:
+1. Go to login page. 2. Enter valid username and password. 3. Click on Sign In button.
+
+Expected : User should be redirected to the shop page after successful login.
+Actual   : User remains on the login page without redirection.
+
+────────────────────────────────────────────────────────────
+[FINDING]  2026-03-19 20:54:24
+Area        : Cart
+Severity    : High
+Summary     : Add to cart button not clickable
+Jira Ticket : KAN-8
+Screenshot  : reports/screenshots/cart-add-button-not-clickable_20260319_205413.png
+
+Steps:
+1. Navigate to the shop page. 2. Attempt to click on the 'Add' button for any product.
+
+Expected : User should be able to add products to the cart.
+Actual   : The 'Add' button is not clickable.
+
+────────────────────────────────────────────────────────────────
+  Session ended : 2026-03-19 20:54:26
+  Steps taken   : 20
+  Bugs filed    : 2
+  Passes logged : 0
+  Jira tickets  : KAN-7, KAN-8
+  Report        : reports/findings.txt
+  Screenshots   : reports/screenshots/
+────────────────────────────────────────────────────────────────
